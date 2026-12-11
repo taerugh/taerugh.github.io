@@ -2,8 +2,8 @@
 layout: page
 title: Clippership v1
 description: building another autonomous sailboat
-category: secret
-importance: 95
+category: archive
+importance: 100
 ---
 
 <div style="max-height: 380px; overflow: hidden;">

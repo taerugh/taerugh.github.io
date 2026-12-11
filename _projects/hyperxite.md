@@ -4,7 +4,7 @@ title: HyperXite
 description: designing and building a linear induction motor
 img: assets/img/hyperxite/hyperxite.jpg
 category: archive
-importance: 99
+importance: 98
 ---
 
 On the UCI HyperXite team, I worked on the R&D and Propulsion teams to develop our first linear induction motor for a hyperloop pod. We designed and built a short-stator double-sided linear induction motor.

@@ -4,7 +4,7 @@ title: Greensteam
 description: developing conceptual engine designs
 img: assets/img/greensteam/greensteam.jpg
 category: archive
-importance: 100
+importance: 99
 ---
 
 The [Greensteam](https://simonpenny.net/greensteam.html) research project aims to develop a sustainable alternative to internal combustion generators for small-scale power generation in remote communities. As the Engine Team Lead, I was responsible for mentoring 3 students, conducting research and design relating to power generation from steam, and writing research reports and grant proposals.
