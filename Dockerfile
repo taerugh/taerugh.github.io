@@ -1,5 +1,5 @@
 # Local development image; matches the Ruby version used by the deploy workflow.
-FROM ruby:3.3.5-slim
+FROM ruby:3.3-slim
 
 RUN apt-get update -y && \
     apt-get install -y --no-install-recommends build-essential imagemagick && \
