@@ -5,9 +5,10 @@ description: state estimation of cloth
 img: assets/img/cloth/model_meas_est.png
 category: featured
 importance: 97
+math: true
 ---
 
-In the [Robotic Exploration Lab](https://rexlab.ri.cmu.edu) at [Carnegie Mellon](https://www.cmu.edu), I worked on a project to do state estimation of cloth. Robotic manipulation of nonrigid objects is a dificult task that people care about, i.e. "why can't a robot fold my clothes?". A large part of this problem is with estimating the state of the object and predicting how it will interact with its surroundings. We wanted to see what results we could achieve with a model-based approach.
+In the [Robotic Exploration Lab](https://rexlab.ri.cmu.edu) at [Carnegie Mellon](https://www.cmu.edu), I worked on a project to do state estimation of cloth. Robotic manipulation of nonrigid objects is a difficult task that people care about, i.e. "why can't a robot fold my clothes?". A large part of this problem is with estimating the state of the object and predicting how it will interact with its surroundings. We wanted to see what results we could achieve with a model-based approach.
 
 {% include figure.liquid loading="eager" path="assets/img/cloth/poster.jpg" title="cloth state estimation poster" class="img-fluid rounded z-depth-1" %}
 <br>

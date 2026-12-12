@@ -2,22 +2,25 @@
 
 My personal website based on [al-folio](https://github.com/alshedivat/al-folio).
 
-## Local setup using Docker
+## Local preview
 
-- First, install [docker](https://docs.docker.com/get-docker/) and [docker-compose](https://docs.docker.com/compose/install/).
-- Finally, run the following command that will pull the latest pre-built image from DockerHub and will run your website.
+Requires [Docker](https://docs.docker.com/get-docker/). Builds an image with the same Ruby and gems as the deploy workflow, then serves the site at `http://localhost:8080`, rebuilding on file changes (refresh the browser to see them):
 
 ```bash
-docker compose pull
-docker compose up
+docker compose up --build
 ```
 
-Note that when you run it for the first time, it will download a docker image of size 400MB or so. To see the template running, open your browser and go to `http://localhost:8080`.
+If `localhost` shows nothing, use `http://0.0.0.0:8080` instead.
 
-## Run prettier code formatting
+Restart the container (`docker compose restart`) after editing `_config.yml`.
 
-Follow the first 2 steps in [this tutorial](https://george-gca.github.io/blog/2023/slidev_for_non_web_devs/) (Installing node version manager (nvm) and Installing Node (latest version)), then, install it using `npm install prettier` inside the project directory, or install it globally on your computer using `npm install -g prettier`. Then run:
+## Formatting
 
 ```bash
+npm install
 npx prettier . --write
 ```
+
+## Deployment
+
+Pushing to `main` builds the site and deploys it with GitHub Pages Actions (`.github/workflows/deploy.yml`).
