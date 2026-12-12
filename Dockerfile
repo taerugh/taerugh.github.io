@@ -13,6 +13,5 @@ WORKDIR /srv/jekyll
 COPY Gemfile Gemfile.lock ./
 RUN bundle install
 
-EXPOSE 8080
 
-CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0", "--port", "8080", "--force_polling"]
+CMD ["bundle", "exec", "jekyll", "serve", "--host", "127.0.0.1", "--port", "8080", "--force_polling"]

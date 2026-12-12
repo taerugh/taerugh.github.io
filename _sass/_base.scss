@@ -164,10 +164,40 @@ ul.task-list input[type="checkbox"] {
   text-align: center;
 }
 
+// Images side by side in a row all take the height of the tallest one; the others are
+// cropped (object-fit: cover) rather than stretched. Below sm the columns stack.
+
+@media (min-width: 576px) {
+  .row > [class*="col"]:has(> figure) {
+    padding-bottom: 1rem;
+
+    > figure {
+      height: 100%;
+      margin-bottom: 0;
+
+      > picture {
+        display: block;
+        height: 100%;
+      }
+
+      img {
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+}
+
 // Card
 
 .card {
   background-color: var(--global-card-bg-color);
+
+  // Thumbnails share one aspect ratio so cards in a row line up; cropped, not stretched.
+  .card-img-top {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
 
   .card-img {
     width: 100%;

@@ -10,8 +10,6 @@ Requires [Docker](https://docs.docker.com/get-docker/). Builds an image with the
 docker compose up --build
 ```
 
-If `localhost` shows nothing, use `http://0.0.0.0:8080` instead.
-
 Restart the container (`docker compose restart`) after editing `_config.yml`.
 
 ## Formatting

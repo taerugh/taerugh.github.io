@@ -2,18 +2,17 @@
 layout: page
 title: Clippership v1
 description: building another autonomous sailboat
+img: assets/img/clippership_v1/sailing_golden_gate.jpg
 category: archive
-importance: 100
+importance: 95
 ---
 
-<div style="max-height: 380px; overflow: hidden;">
-  <div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-      {% include figure.liquid path="assets/img/clippership_v1/on_drydock.jpg" title="Boat on drydock" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-      {% include figure.liquid path="assets/img/clippership_v1/installing_mast_base.jpg" title="Installing mast base" class="img-fluid rounded z-depth-1" %}
-    </div>
+<div class="row justify-content-sm-center">
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/clippership_v1/on_drydock.jpg" title="Boat on drydock" class="img-fluid rounded z-depth-1" %}
+  </div>
+  <div class="col-sm-4 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/clippership_v1/installing_mast_base.jpg" title="Installing mast base" class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
@@ -37,14 +36,12 @@ importance: 100
 </div>
 <br>
 
-<div style="max-height: 380px; overflow: hidden;">
-  <div class="row justify-content-sm-center">
-    <div class="col-sm-4 mt-3 mt-md-0">
-      {% include figure.liquid path="assets/img/clippership_v1/prototype_electrical_wall.jpg" title="Prototype electrical wall" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-8 mt-3 mt-md-0">
-      {% include figure.liquid path="assets/img/clippership_v1/installed_electrical_wall.jpg" title="Installed electrical wall" class="img-fluid rounded z-depth-1" %}
-    </div>
+<div class="row justify-content-sm-center">
+  <div class="col-sm-4 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/clippership_v1/prototype_electrical_wall.jpg" title="Prototype electrical wall" class="img-fluid rounded z-depth-1" %}
+  </div>
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/clippership_v1/installed_electrical_wall.jpg" title="Installed electrical wall" class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
@@ -52,17 +49,28 @@ importance: 100
 </div>
 <br>
 
-<div style="max-height: 380px; overflow: hidden;">
-  <div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-      {% include figure.liquid path="assets/img/clippership_v1/testing_cameras.jpg" title="Testing cameras" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-      {% include figure.liquid path="assets/img/clippership_v1/testing_slew.gif" title="Testing slew" class="img-fluid rounded z-depth-1" %}
-    </div>
+<div class="row justify-content-sm-center">
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/clippership_v1/testing_cameras.jpg" title="Testing cameras" class="img-fluid rounded z-depth-1" %}
+  </div>
+  <div class="col-sm-4 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/clippership_v1/testing_slew.gif" title="Testing slew" class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
   Testing cameras (left), and testing slew (right).
+</div>
+<br>
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-4 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/clippership_v1/sailing.jpg" title="Sailing" class="img-fluid rounded z-depth-1" %}
+  </div>
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/clippership_v1/sailing_golden_gate.jpg" title="Sailing by the Golden Gate" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+<div class="caption">
+  Sailing.
 </div>
 <br>

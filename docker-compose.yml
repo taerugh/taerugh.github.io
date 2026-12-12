@@ -1,8 +1,8 @@
 services:
   jekyll:
     build: .
-    ports:
-      - 8080:8080
+    # Host networking: a VPN route covering Docker's bridge subnet (172.x) breaks published ports.
+    network_mode: host
     volumes:
       - .:/srv/jekyll
     environment:

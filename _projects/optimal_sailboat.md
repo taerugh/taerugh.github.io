@@ -4,7 +4,7 @@ title: Optimal Sailboat
 description: optimal control and planning for a sailboat
 img: assets/img/optimal_sailboat/lasf_route_static.png
 category: featured
-importance: 97
+importance: 98
 ---
 
 For [16-745 Optimal Control & Reinforcement Learning](https://optimalcontrol.ri.cmu.edu/) course at [Carnegie Mellon](https://www.cmu.edu), I did a project to optimally route and control an autonomous sailboat from given start and end points, accounting for sailboat dynamics and predicted weather. Check out the [GitHub repository](https://github.com/taerugh/OptimalSailboat) and [full report](/assets/pdf/optimal_sailboat_report.pdf).
